@@ -31,6 +31,7 @@
 
         ws.onmessage = function(e) {
             gugugaga.innerHTML += e.data +"<br>"
+          window.scrollTo(0, document.body.scrollHeight);
         };
         function fa(){
         ws.send(mz + ":" +qwe.value);
