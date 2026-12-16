@@ -25,7 +25,7 @@
                 background:pink;
             }
         </style>
-        <input id = 'mz' onkeydown = "if(event.key === 'Enter')
+        <input id = 'mz' onkeydown = "if(event.key === 'Space')">
       <div id = 'gugugaga'></div>
       <input id ='qwe' onkeydown = "if(event.key === 'Enter') fa()">
       <button id = "g" onclick = "fa()">gugugaga发送</button>
@@ -34,10 +34,10 @@
         const ws = new WebSocket("wss://gugugaga-u8dw.onrender.com")
 
         ws.onmessage = function(e) {
-            gugugaga.innerHTML += mz + e.data +"<br>"
+            gugugaga.innerHTML += e.data +"<br>"
         };
         function fa(){
-        ws.seng(mz.value + ":" +qwe.value);
+        ws.send(mz.value + ":" +qwe.value);
         qwe.value = "";
         }
     </script>
