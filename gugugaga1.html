@@ -1,24 +1,44 @@
 <html>
-  <title>咕咕嘎嘎聊天室</title>
-  <body>
-    <div id="box"></div>
-    <input id="msg">
-    <button onclick="send()">发送</button>
-
+  <title>gugugaga</title>
+    <body>
+        <style>
+            #qwe{
+                position:fixed;
+                left:500;
+                top:500;
+                width:500px;
+                height:100px;
+                background:pink;
+            }
+            #g{
+                position:fixed;
+                left:1000;
+                top:500;
+                width:100;
+                height:100;
+                background:pink;
+            }  
+            #mz{
+                position:fixed;
+                width:150;
+                height:40;
+                background:pink;
+            }
+        </style>
+        <input id = 'mz' onkeydown = "if(event.key === 'Enter')
+      <div id = 'gugugaga'></div>
+      <input id ='qwe' onkeydown = "if(event.key === 'Enter') fa()">
+      <button id = "g" onclick = "fa()">gugugaga发送</button>
+    </body>
     <script>
-      const ws = new WebSocket("ws://localhost:3000");
+        const ws = new WebSocket("ws://localhost:3000")
 
-      ws.onmessage = function(e) {
-        document.getElementById("box").innerHTML += e.data + "<br>";
-      };
-
-      function send() {
-        let text = document.getElementById("msg").value;
-        if (text === "") return;
-
-        ws.send(text);
-        document.getElementById("msg").value = "";
-      }
+        ws.onmessage = function(e) {
+            gugugaga.innerHTML += mz + e.data +"<br>"
+        };
+        function fa(){
+        ws.seng(mz.value + ":" +qwe.value);
+        qwe.value = "";
+        }
     </script>
-  </body>
 </html>
