@@ -18,12 +18,8 @@
                 height:100;
                 background:pink;
             }  
-            #mz{
-                position:fixed;
-                width:150;
-                height:40;
-                background:pink;
-            }
+            
+          
         </style>
         <input id = 'mz' >
       <div id = 'gugugaga'></div>
@@ -31,6 +27,7 @@
       <button id = "g" onclick = "fa()">gugugaga发送</button>
     </body>
     <script>
+      let mz = prompt("你的名字")
         const ws = new WebSocket("wss://gugugaga-u8dw.onrender.com")
 
         ws.onmessage = function(e) {
